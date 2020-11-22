@@ -2,9 +2,28 @@ Here's a list of features added to each version of Spirit.
 
 (pre-releases aren't covered, nor are small bug fixes)
 
-# SOHL 1.4, 1.5, 1.6, 1.7, 1.8
+# SOHL 1.5, 1.6, 1.7, 1.8
 
 - todo
+
+# SOHL 1.4
+
+- Features
+    - FMOD functionality (startaudio, stopaudio)
+    - "Tron 2.0 style glow" implementation (r_glow)
+    - Flag to enable gauss jumping in single player
+- New entities
+    - ambient_fmodstream (aka trigger_mp3audio)
+    - calc_angletransform
+    - env_mirror
+    - func_vehicle (doesn't work!)
+    - trigger_viewset
+    - weapon_debug
+- Modified entities
+    - doors: Options for acceleration
+    - barney, hgrunt, mp5, python, shotgun, glock: Dynamic lights when shooting
+    - monster_generic: Added some more options
+    - monstermaker: Something about dynamic angles/offsets for spawn location
 
 # SOHL 1.2
 
