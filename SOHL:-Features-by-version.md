@@ -2,9 +2,25 @@ Here's a list of features added to each version of Spirit.
 
 (pre-releases aren't covered, nor are small bug fixes)
 
-# SOHL 1.5, 1.6, 1.7, 1.8
+# SOHL 1.6, 1.7, 1.8
 
 - todo
+
+# SOHL 1.5
+
+- Features
+    - Custom HUD / menu / map briefing / inventory system
+    - Custom "death techniques"
+    - Improved thirdperson camera
+- New entities
+    - rain_settings
+    - rain_modify
+    - item_medicalkit
+    - item_antirad
+    - item_flare
+    - item_camera
+- Removed entities
+    - func_vehicle (because it didn't work)
 
 # SOHL 1.4
 
