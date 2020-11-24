@@ -1,8 +1,11 @@
-Here's a list of features added to each version of Spirit.
+Here's a list of major features (no bug fixes) added to each version of Spirit.
 
-(pre-releases aren't covered, nor are small bug fixes)
+Versions that are not covered:
+- 0.4 to 0.7 - pre-release versions
+- 1.3 - didn't exist
+- 1.6, 1.7, 1.9 - alternate forks, not used by many mods
 
-# SOHL 1.6, 1.7, 1.8
+# SOHL 1.8
 
 - todo
 
