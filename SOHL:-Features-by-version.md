@@ -7,7 +7,21 @@ Versions that are not covered:
 
 # SOHL 1.8
 
-- todo
+- Features
+    - **Removed**: "Tron 2.0 style glow" implementation (r_glow)
+    - "Clamp view" functionality
+- New entities
+    - calc_posfroment
+    - calc_numfromnum
+    - calc_numfroment
+    - calc_numfromvec
+    - calc_fallback
+    - calc_fromcvar
+    - calc_vecfroment
+    - calc_angles
+    - calc_vecfrompos
+    - calc_vecfromvec
+    - watcher_number
 
 # SOHL 1.5
 
