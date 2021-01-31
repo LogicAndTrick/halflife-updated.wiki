@@ -1,0 +1,31 @@
+# Spirit Level
+
+Spirit Level (working title) is a fork of Spirit 1.8 with the following goals:
+
+- Fix bugs and issues
+- Remove or complete unfinished features
+- Clean up code and fix it for modern tools
+
+## Current changes
+
+- Merged the halflife-updated changes into the code base (modern SDK, works on VS2019)
+- Removed dependency on CG dlls (these are required but not used by SOHL 1.8)
+- Fixes for game_player_equip from TWHL Tower 2
+-- Works properly after loading a save game
+-- Works for snarks and other weapon types
+-- Fixed indexing so all weapons work correctly
+- The game title doesn't re-display after loading a save game (this is "show half-life title" worldspawn setting)
+- env_particle now works when it's not one of the first 256 entities in the map
+
+## TODO
+
+- Support for Linux compiles
+- Reported issues to be investigated:
+-- Move to position for scripted sequences often causes NPCs to snap to the angle of the sequence entity, rather than turning around
+-- Monstermaker entities, when triggered, appear to match the player's speed and direction, causing monsters to spawn away from their intended location, sometimes embedded in walls
+- Review messy/bug-prone code
+-- game_player_equip
+-- ...and more...
+- Investigate replacing env_particle with Steam HL's particle manager
+- Fix fog
+- Try and make rain look better (also add snow and wind particles like HL does?)
