@@ -16,6 +16,7 @@ Spirit Level (working title) is a fork of Spirit 1.8 with the following goals:
 -- Fixed indexing so all weapons work correctly
 - The game title doesn't re-display after loading a save game (this is "show half-life title" worldspawn setting)
 - env_particle now works when it's not one of the first 256 entities in the map
+- env_rain replaced with env_weather_precipitation and env_weather_wind - the new rain effects use the Steam particle code from HLEnhanced, which replicates the much better looking rain and snow in CS 1.6
 
 ## TODO
 
@@ -26,6 +27,4 @@ Spirit Level (working title) is a fork of Spirit 1.8 with the following goals:
 - Review messy/bug-prone code
 -- game_player_equip
 -- ...and more...
-- Investigate replacing env_particle with Steam HL's particle manager
 - Fix fog
-- Try and make rain look better (also add snow and wind particles like HL does?)
