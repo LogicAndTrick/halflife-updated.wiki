@@ -28,3 +28,5 @@ Spirit Level (working title) is a fork of Spirit 1.8 with the following goals:
 -- game_player_equip
 -- ...and more...
 - Fix fog
+- Crash on (on save?) when trigger_inout entities are killed
+- Crash on save when entities are parented to themselves (loop in parent hierarchy)
