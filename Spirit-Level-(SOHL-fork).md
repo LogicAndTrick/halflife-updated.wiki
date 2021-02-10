@@ -8,16 +8,28 @@ Spirit Level (working title) is a fork of Spirit 1.8 with the following goals:
 
 ## Current changes
 
-- Merged the halflife-updated changes into the code base (modern SDK, works on VS2019)
-- Removed dependency on CG dlls (these are required but not used by SOHL 1.8)
-- Fixes for game_player_equip from TWHL Tower 2
-    - Works properly after loading a save game
-    - Works for snarks and other weapon types
-    - Fixed indexing so all weapons work correctly
-- The game title doesn't re-display after loading a save game (this is "show half-life title" worldspawn setting)
-- env_particle now works when it's not one of the first 256 entities in the map
-- env_rain replaced with env_weather_precipitation and env_weather_wind - the new rain effects use the Steam particle code from HLEnhanced, which replicates the much better looking rain and snow in CS 1.6
-- Removed graphical effects that don't work in Steam: func_shine, env_mirror
+- General
+    - Merged the halflife-updated changes into the code base (modern SDK, works on VS2019)
+- Bug fixes
+    - Fixes for game_player_equip from TWHL Tower 2
+        - Works properly after loading a save game
+        - Works for snarks and other weapon types
+        - Fixed indexing so all weapons work correctly
+    - env_particle now works when it's not one of the first 256 entities in the map
+    - Removed dependency on CG dlls (these are required but not used by SOHL 1.8)
+- New features
+    - The game title doesn't re-display after loading a save game (this is "show half-life title" worldspawn setting)
+    - env_weather_precipitation and env_weather_wind - new rain effects made with the Steam particle code from HLEnhanced, which replicates the look of the rain and snow in CS 1.6
+- Code cleanup:
+    - Split each class into its own .h/.cpp files
+    - Formatting code on each file
+    - Try to remove the requirement for specific headers to be included before others
+    - Still a work in progress
+- Removed functionality:
+    - env_rain, replaced with env_weather_precipitation and env_weather_wind which look much nicer
+    - Graphical effects that don't work in Steam: func_shine, env_mirror
+    - "Inventory" functionality, that was very specific to one mod and not useful
+    - "Custom menu" vgui panel, which doesn't appear to be useful
 
 ## TODO
 
