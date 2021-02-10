@@ -17,6 +17,7 @@ Spirit Level (working title) is a fork of Spirit 1.8 with the following goals:
 - The game title doesn't re-display after loading a save game (this is "show half-life title" worldspawn setting)
 - env_particle now works when it's not one of the first 256 entities in the map
 - env_rain replaced with env_weather_precipitation and env_weather_wind - the new rain effects use the Steam particle code from HLEnhanced, which replicates the much better looking rain and snow in CS 1.6
+- Removed graphical effects that don't work in Steam: func_shine, env_mirror
 
 ## TODO
 
@@ -26,7 +27,8 @@ Spirit Level (working title) is a fork of Spirit 1.8 with the following goals:
 -- Monstermaker entities, when triggered, appear to match the player's speed and direction, causing monsters to spawn away from their intended location, sometimes embedded in walls
 - Review messy/bug-prone code
 -- game_player_equip
--- ...and more...
-- Fix fog
+-- ...and others...
+- Fix fog - mirrors and shiny surfaces are fine to remove, but fog is a much-demanded feature, so implement it properly instead of removing it. Use this code: https://twhl.info/wiki/page/Tutorial%3A_Coding_Fog
+- Replace the fmod MP3 player with the Steam one (?) - put the mp3 path into the `netname` (for example), and then run `mp3 play <path>` using `CLIENT_COMMAND`
 - Crash on (on save?) when trigger_inout entities are killed
 - Crash on save when entities are parented to themselves (loop in parent hierarchy)
