@@ -27,6 +27,8 @@ Spirit Level (working title) is a fork of Spirit 1.8 with the following goals:
     - Formatting code on each file
     - Try to remove the requirement for specific headers to be included before others
     - Merged shared vector/math code into a single shared library (with backwards-compatible wrapper for client and PM code)
+    - Code for player_weaponstrip rewritten to be easier to read and use, more extensible to new ammo types and weapons
+    - Removed debugger/generic weapons, restored weapon indexes to their original values from the HL SDK
     - Still a work in progress
 - Removed functionality:
     - env_rain, replaced with env_weather_precipitation and env_weather_wind which look much nicer
@@ -41,9 +43,6 @@ Spirit Level (working title) is a fork of Spirit 1.8 with the following goals:
     - Move to position for scripted sequences often causes NPCs to snap to the angle of the sequence entity, rather than turning around
     - Monstermaker entities, when triggered, appear to match the player's speed and direction, causing monsters to spawn away from their intended location, sometimes embedded in walls
 - Review messy/bug-prone code
-    - game_player_equip
-    - remove dumb debug weapon and restore weapon indexes to their original values
-    - ...and others...
 - Fix fog - mirrors and shiny surfaces are fine to remove, but fog is a much-demanded feature, so implement it properly instead of removing it. Use this code: https://twhl.info/wiki/page/Tutorial%3A_Coding_Fog
 - Replace the fmod MP3 player with the Steam one (?) - put the mp3 path into the `netname` (for example), and then run `mp3 play <path>` using `CLIENT_COMMAND`
     - Alternative (make this optional?) - include FMOD (update to latest), and add proper support for it to play/stop/pause when the player pauses, changes level, or disconnects, and obey the mp3 volume setting
