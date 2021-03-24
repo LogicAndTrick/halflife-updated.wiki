@@ -17,6 +17,7 @@ Spirit Level (working title) is a fork of Spirit 1.8 with the following goals:
         - Fixed indexing so all weapons work correctly
     - env_particle now works when it's not one of the first 256 entities in the map
     - Removed dependency on CG dlls (these are required but not used by SOHL 1.8)
+    - Move to position for scripted sequences causing NPCs to snap to the angle of the sequence entity, rather than turning around
 - New features for mappers
     - The game title doesn't re-display after loading a save game (this is "show half-life title" worldspawn setting)
     - env_weather_precipitation and env_weather_wind - new rain effects made with the Steam particle code from HLEnhanced, which replicates the look of the rain and snow in CS 1.6
@@ -40,8 +41,8 @@ Spirit Level (working title) is a fork of Spirit 1.8 with the following goals:
 
 - Support for Linux compiles
 - Reported issues to be investigated:
-    - Move to position for scripted sequences often causes NPCs to snap to the angle of the sequence entity, rather than turning around
     - Monstermaker entities, when triggered, appear to match the player's speed and direction, causing monsters to spawn away from their intended location, sometimes embedded in walls
+    - The "kill" option in "trigger to send" on multi_managers not working in 1.8
 - Review messy/bug-prone code
 - Fix fog - mirrors and shiny surfaces are fine to remove, but fog is a much-demanded feature, so implement it properly instead of removing it. Use this code: https://twhl.info/wiki/page/Tutorial%3A_Coding_Fog
 - Replace the fmod MP3 player with the Steam one (?) - put the mp3 path into the `netname` (for example), and then run `mp3 play <path>` using `CLIENT_COMMAND`
