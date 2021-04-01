@@ -41,11 +41,15 @@ Spirit Level (working title) is a fork of Spirit 1.8 with the following goals:
 ## TODO
 
 - Support for Linux compiles
-- Reported issues to be investigated:
-    - The "kill" option in "trigger to send" on multi_managers not working in 1.8
 - Review messy/bug-prone code
 - Fix fog - mirrors and shiny surfaces are fine to remove, but fog is a much-demanded feature, so implement it properly instead of removing it. Use this code: https://twhl.info/wiki/page/Tutorial%3A_Coding_Fog
 - Replace the fmod MP3 player with the Steam one (?) - put the mp3 path into the `netname` (for example), and then run `mp3 play <path>` using `CLIENT_COMMAND`
     - Alternative (make this optional?) - include FMOD (update to latest), and add proper support for it to play/stop/pause when the player pauses, changes level, or disconnects, and obey the mp3 volume setting
 - Crash on (on save?) when trigger_inout entities are killed
 - Crash on save when entities are parented to themselves (loop in parent hierarchy)
+
+## Possible todo? (need more info)
+
+- Possible bugs?
+    - The "kill" option in "trigger to send" on multi_managers not working in 1.8
+        - Tested this in a simple map and it works - need more details on how to reproduce
